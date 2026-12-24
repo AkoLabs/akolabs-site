@@ -3,45 +3,77 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Akolabs: small, calm, privacy-first tools</title>
-<meta name="description" content="Akolabs builds small, calm, privacy-first tools. Our first app is AkoDito, a minimal location reminder for Android.">
+<title>AkoDito: your tasks, at the right place</title>
+<meta name="description" content="AkoDito shows your list when you arrive at, or leave, the places you save. Minimal by design. Not a tracker. Android beta.">
 <meta name="theme-color" content="#1B365D">
-<meta property="og:title" content="Akolabs">
-<meta property="og:description" content="Small, calm, privacy-first tools.">
+<meta property="og:title" content="AkoDito: I'm here.">
+<meta property="og:description" content="Your tasks, at the right place. A minimal reminder app for Android. Not a tracker.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://akolabs.app/">
+<meta property="og:url" content="https://akodito.app/">
+<meta property="og:image" content="https://akodito.app/og.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="/">Akolabs</a>
-    <nav><a href="#products">Products</a><a href="#contact">Contact</a></nav>
+    <a class="brand" href="/"><img src="mark.svg" alt="">AkoDito</a>
+    <nav><a href="#how">How it works</a><a href="howto.html">How to</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
   </header>
+
   <main>
     <div class="hero">
-      <h1>Small, calm, privacy-first tools.</h1>
-      <p class="lead">Akolabs makes simple software that does one thing well, looks clean, and respects your privacy.</p>
+      <div class="logo-badge"><img src="logo.svg" alt="AkoDito: I'm here."></div>
+      <h1>Your tasks, at the right place.</h1>
+      <p class="lead">Save the places you go. Add what you need to do or bring. AkoDito shows your list when you arrive, or when you leave.</p>
+      <span class="pill">Android beta, invitation only for now</span><br>
+      <!-- Replace the address below with your domain email when it is set up -->
+      <a class="btn primary" href="mailto:akoditolabs@gmail.com?subject=AkoDito%20beta%20access&body=Hi!%20I'd%20like%20to%20try%20the%20AkoDito%20beta.%0A%0AMy%20Android%20phone%3A%20%0AThe%20Google%20account%20email%20to%20invite%3A%20">Request beta access</a>
+      <a class="btn ghost" href="howto.html">How to use it</a>
     </div>
 
-    <section id="products">
-      <h2>Products</h2>
-      <div class="card">
-        <h3>AkoDito</h3>
-        <p>Your tasks, at the right place. A minimal reminder app that shows your list when you arrive at, or leave, the places you save. Not a tracker. Android beta.</p>
-        <p style="margin-top:12px"><a class="btn primary" href="https://akodito.app">Visit AkoDito</a></p>
+    <section id="how">
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="card"><h3>1. Save a place</h3><p>Pick it on the map or search for it. Choose how close you need to be.</p></div>
+        <div class="card"><h3>2. Add your tasks</h3><p>What to buy, bring, or do there. Add a date or time if it matters.</p></div>
+        <div class="card"><h3>3. Get your list</h3><p>When you arrive, or when you leave, AkoDito shows what you need.</p></div>
       </div>
-      <p style="color:var(--muted);margin-top:14px">More to come.</p>
+      <p style="color:var(--muted)">You decide when a task is done. Only you can check it off, and your history lets you reuse tasks.</p>
     </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <!-- Replace with your domain email when it is set up -->
-      <p><a href="mailto:akoditolabs@gmail.com">akoditolabs@gmail.com</a></p>
+    <section>
+      <h2>Not a tracker.</h2>
+      <ul class="clean">
+        <li>AkoDito does not follow you or keep a history of where you have been.</li>
+        <li>Nobody can see where you are.</li>
+        <li>It watches only the few places you choose to save, and your phone notices when you arrive.</li>
+        <li>Minimal by design: a clean list, no feeds, no extras.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Good to know</h2>
+      <ul class="clean">
+        <li>AkoDito uses your phone's built-in place alerts, which are designed to use little battery. It does not keep your GPS running.</li>
+        <li>Alerts can be a minute or two late. Smaller circles alert closer to the place but can be late; larger circles are more dependable.</li>
+        <li>Your places and tasks stay on your phone. If you sign in, they are also backed up to your private account so you can restore them on a new phone.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Join the beta</h2>
+      <p>We are testing AkoDito with a small group of people on Android phones and would love your honest feedback. Send a note and we will invite you.</p>
+      <a class="btn primary" href="mailto:akoditolabs@gmail.com?subject=AkoDito%20beta%20access">Request beta access</a>
     </section>
   </main>
-  <footer>&copy; 2026 Akolabs</footer>
+
+  <footer>
+    AkoDito is made by <a href="https://akolabs.app">Akolabs</a>.<br>
+    <a href="howto.html">How to</a> &middot; <a href="howto-vi.html" lang="vi" hreflang="vi">Ti&#7871;ng Vi&#7879;t</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot;
+    <a href="mailto:akoditolabs@gmail.com">Contact</a><br>
+    &copy; 2026 Akolabs
+  </footer>
 </div>
 </body>
 </html>
