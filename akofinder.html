@@ -29,7 +29,7 @@ pre{background:var(--card);border:1px solid var(--line);border-radius:12px;paddi
       <div class="logo-badge"><img src="akofinder-logo.png" alt="AkoFinder"></div>
       <h1>AkoFinder Read Me</h1>
       <p class="lead">AkoFinder shows what starts with Windows and turns startups on or off. AkoFinder also uninstalls apps and removes leftovers.</p>
-      <span class="pill">Beta for Windows, version 0.15.2</span>
+      <span class="pill">Beta for Windows, version 0.15.6</span>
     </div>
     <div class="notice"><strong>Always make a restore point first.</strong> AkoFinder is a beta, tested on one PC so far. Turning off the wrong startup can stop an app, or Windows, from working.</div>
 
@@ -57,20 +57,20 @@ pre{background:var(--card);border:1px solid var(--line);border-radius:12px;paddi
     <section class="step">
       <h2>3. Install</h2>
       <ol class="clean">
-        <li>Save <strong>AkoFinder-0.15.2.zip</strong> in Downloads. Leave the zip closed.</li>
+        <li>Save <strong>AkoFinder-0.15.6.zip</strong> in Downloads. Leave the zip closed.</li>
         <li>Right-click Start and open <strong>Terminal (Admin)</strong>. On Windows 10, open <strong>Windows PowerShell (Admin)</strong>.</li>
         <li>Copy the whole command below, paste, and press Enter.</li>
       </ol>
       <pre tabindex="0"><code>&amp; {
-  $zip = &quot;$HOME\Downloads\AkoFinder-0.15.2.zip&quot;
-  $to  = &quot;$HOME\AkoFinder-0.15.2&quot;
+  $zip = &quot;$HOME\Downloads\AkoFinder-0.15.6.zip&quot;
+  $to  = &quot;$HOME\AkoFinder-0.15.6&quot;
   if (-not (Test-Path $zip)) { &quot;STOP: the zip is not in Downloads&quot;; return }
-  if ((Get-FileHash $zip).Hash -ne &quot;DABC5D033789D6EA618B0AB263A7C6490147AFA127C241BA6C19827E5CF9FE0F&quot;) { &quot;STOP: the zip is not the right file&quot;; return }
+  if ((Get-FileHash $zip).Hash -ne &quot;A06A47EE8AAAA8F24603945CE44834CB9585092C5E0A498DE0847D4F96FD9B60&quot;) { &quot;STOP: the zip is not the right file&quot;; return }
   Expand-Archive $zip $to -Force
-  &quot;Zip OK, starting 0.15.2&quot;
+  &quot;Zip OK, starting 0.15.6&quot;
   powershell -NoProfile -ExecutionPolicy Bypass -File &quot;$to\Setup.ps1&quot;
 }</code></pre>
-      <p>The command checks the zip and installs AkoFinder. Expect <strong>Zip OK, starting 0.15.2</strong>, then <strong>Setup finished.</strong> A line with <strong>STOP</strong> says what is wrong.</p>
+      <p>The command checks the zip and installs AkoFinder. Expect <strong>Zip OK, starting 0.15.6</strong>, then <strong>Setup finished.</strong> A line with <strong>STOP</strong> says what is wrong.</p>
       <p>Windows asks for permission each time AkoFinder opens, and shows an unknown publisher because AkoFinder is not signed yet. If antivirus blocks AkoFinder, stop there and send feedback.</p>
     </section>
 
@@ -109,7 +109,7 @@ pre{background:var(--card);border:1px solid var(--line);border-radius:12px;paddi
       <h2>7. Privacy</h2>
       <ul class="clean">
         <li>AkoFinder sends nothing to AkoLabs. The log stays on the PC.</li>
-        <li><strong>Learn more</strong> opens a web page.</li>
+        <li><strong>Learn more</strong> and <strong>Read Me</strong> each open a web page.</li>
         <li><strong>Search VirusTotal</strong> opens a web page with the fingerprint of the file. The file is not sent.</li>
       </ul>
     </section>

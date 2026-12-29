@@ -39,47 +39,57 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
     <section id="contents">
       <h2>Choose a task</h2>
       <div class="steps">
-        <a class="card" href="#read"><h3>1. Main window</h3><p>The two lists, the Impact colors and the memory bar.</p></a>
+        <a class="card" href="#read"><h3>1. Main window</h3><p>The two lists, the Impact colors and the memory gauge.</p></a>
         <a class="card" href="#off"><h3>2. Disable startup</h3><p>Pick a safe app, disable, and check after a restart.</p></a>
         <a class="card" href="#on"><h3>3. Enable startup</h3><p>Press Enable, or restore in Review changes.</p></a>
         <a class="card" href="#gray"><h3>4. When a button is gray</h3><p>Why some items are locked, and what typing OFF means.</p></a>
-        <a class="card" href="#memory"><h3>5. Free memory</h3><p>Choose which running apps to stop. Save work first.</p></a>
-        <a class="card" href="#uninstall"><h3>6. Uninstall an app</h3><p>AkoUninstaller: restore point, uninstall, search, choose.</p></a>
-        <a class="card" href="#clean"><h3>7. Remove or restore leftovers</h3><p>Deep Cleaning, and what each label means.</p></a>
-        <a class="card" href="#feedback"><h3>8. Send feedback</h3><p>Copy status, and what to write.</p></a>
+        <a class="card" href="#uninstall"><h3>5. Uninstall an app</h3><p>AkoUninstaller: restore point, uninstall, search, choose.</p></a>
+        <a class="card" href="#clean"><h3>6. Remove or restore leftovers</h3><p>Deep Cleaning, and what each label means.</p></a>
+        <a class="card" href="#feedback"><h3>7. Send feedback</h3><p>Copy status, and what to write.</p></a>
       </div>
     </section>
 
     <section class="step" id="read">
       <h2>1. Main window</h2>
       <p><strong>Goal:</strong> know what each part is for. Looking changes nothing.</p>
-      <figure><a href="akofinder-howto-main.png"><img src="akofinder-howto-main.png" alt="The main window with eight parts marked A to H"></a><figcaption>The main window.</figcaption></figure>
+      <figure><a href="akofinder-howto-main.png"><img src="akofinder-howto-main.png" alt="The main window with ten parts marked A to J"></a><figcaption>The main window.</figcaption></figure>
       <ul class="clean">
-        <li><strong>A. Version and message:</strong> what AkoFinder found or just did.</li>
+        <li><strong>A. Version and message:</strong> what AkoFinder found, and at what time. To see a startup added later, press <strong>Scan again</strong>.</li>
         <li><strong>B. AkoFinder buttons:</strong> the tasks on this page.</li>
-        <li><strong>C. Memory:</strong> the bar shows free memory, like a phone battery. The comparison shows memory before and after a startup is disabled.</li>
+        <li><strong>C. Memory:</strong> the gauge shows free memory. The comparison shows memory before and after a startup is disabled.</li>
         <li><strong>D. Startup and Search:</strong> choose Automatic, On demand, Turned off or Everything, or type part of a name.</li>
         <li><strong>E. Windows tools:</strong> shortcuts to tools that are part of Windows.</li>
         <li><strong>F. Apps:</strong> startups of installed apps. Start here.</li>
         <li><strong>G. Windows:</strong> startups of Windows. Leave alone at first.</li>
-        <li><strong>H. Details:</strong> what the selected item is, and the buttons for that item.</li>
+        <li><strong>H. Details:</strong> what the selected item is, and the buttons for that item. After a button is pressed, the result is shown above Impact, with the time. A scheduled task also shows the next start.</li>
+        <li><strong>I. Read Me:</strong> opens the Read Me in the browser.</li>
+        <li><strong>J. Display:</strong> choose Follow Windows, Light or Dark. AkoFinder remembers the choice.</li>
       </ul>
       <h3>Impact: what happens when a startup is disabled</h3>
       <div class="scroll"><table>
-        <tr><th>Impact</th><th>Meaning</th><th>First&nbsp;try?</th></tr>
-        <tr><td><span class="dot" style="background:#F08080"></span><strong>Critical</strong></td><td>Windows may stop working properly, or may not start</td><td>No</td></tr>
-        <tr><td><span class="dot" style="background:#FBD9B8"></span><strong>Major</strong></td><td>Something important stops working, such as sound or security updates</td><td>No</td></tr>
-        <tr><td><span class="dot" style="background:#FBF0B8"></span><strong>Minor</strong></td><td>A small feature or a convenience stops working</td><td>Yes</td></tr>
-        <tr><td><span class="dot" style="background:#D2F0D6"></span><strong>None</strong></td><td>Safe to disable, as far as known</td><td>Yes</td></tr>
-        <tr><td><span class="dot" style="background:#E4E8EE"></span><strong>Not&nbsp;sure</strong></td><td>No trusted answer found. Best left on.</td><td>No</td></tr>
+        <tr><th>Impact</th><th>Meaning</th></tr>
+        <tr><td><span class="dot" style="background:#F08080"></span><strong>Critical</strong></td><td>Windows may stop working properly, or may not start</td></tr>
+        <tr><td><span class="dot" style="background:#FBD9B8"></span><strong>Major</strong></td><td>Something important stops working, such as sound or security updates</td></tr>
+        <tr><td><span class="dot" style="background:#FBF0B8"></span><strong>Minor</strong></td><td>A small feature or a convenience stops working</td></tr>
+        <tr><td><span class="dot" style="background:#D2F0D6"></span><strong>None</strong></td><td>Safe to disable, as far as known</td></tr>
+        <tr><td><span class="dot" style="background:#E4E8EE"></span><strong>Not&nbsp;sure</strong></td><td>No trusted answer found. Best left on.</td></tr>
       </table></div>
+      <h3>Memory gauge: free memory, like a phone battery</h3>
+      <figure><a href="akofinder-gauge.png"><img src="akofinder-gauge.png" alt="The AkoFinder memory gauge: green at 60 to 100% free, plenty; yellow at 40 to 59%, fine; orange at 20 to 39%, getting low; red at 0 to 19%, low."></a><figcaption>Ten bars, 10% each.</figcaption></figure>
+      <h3>How the gauge works</h3>
+      <ul class="clean">
+        <li>Each bar is 10% of the memory in the PC. The bars empty from left to right as apps use memory.</li>
+        <li>Green is 60 to 100% free, yellow is 40 to 59%, orange is 20 to 39%, and red is 0 to 19%.</li>
+        <li>The gauge reads memory from Windows about every 3 seconds. The reading waits during scrolling and typing, and pauses while the window is minimized.</li>
+        <li>The gauge does not start a new scan. A full scan runs when AkoFinder opens, after <strong>Scan again</strong>, and after an uninstall with <strong>AkoUninstaller</strong>.</li>
+      </ul>
     </section>
 
     <section class="step" id="off">
       <h2>2. Disable startup</h2>
-      <p><strong>Goal:</strong> one app no longer starts with Windows. The app stays installed and still opens manually.</p>
-      <p><strong>Good first choice:</strong> an app with Impact <strong>Minor</strong> or <strong>None</strong> that is opened manually anyway, such as music, chat or a game launcher.</p>
-      <p><strong>Leave on:</strong> antivirus, backup, sound, graphics, touchpad and keyboard apps.</p>
+      <p><strong>Goal:</strong> the app stays installed and still opens manually.</p>
+      <p><strong>Note:</strong> start with an app/program with <strong>Minor</strong> or <strong>None</strong> Impact that is opened manually.</p>
+      <p><strong>Warning:</strong> disabling apps/programs with <strong>Critical</strong> Impact will adversely affect the PC.</p>
       <ol class="clean">
         <li>In the <strong>Apps</strong> list, click the app.</li>
         <li>Read <strong>Impact</strong> and <strong>Advice</strong>.</li>
@@ -87,16 +97,16 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
       </ol>
       <figure><a href="akofinder-howto-off.png"><img src="akofinder-howto-off.png" alt="The Apps list with Acme Music selected, the details below, and the Disable button"></a><figcaption>Before Disable.</figcaption></figure>
       <ol class="clean" start="4">
-        <li>Check the message under the version. The app is off from the next start.</li>
-        <li><strong>Review changes</strong> is ready. That button restores the original setting.</li>
-        <li>The app leaves the list. To see the app again, set <strong>Startup</strong> to <strong>Turned off</strong>.</li>
+        <li>Read the message above <strong>Impact</strong>, with the time. The message says whether the app is still running.</li>
+        <li>Still running? Leave the app running until the restart, or save work and press <strong>Stop</strong>.</li>
       </ol>
-      <figure><a href="akofinder-howto-after.png"><img src="akofinder-howto-after.png" alt="The top of the window after Disable: the message, the Review changes button and the Startup box"></a><figcaption>After Disable.</figcaption></figure>
-      <ol class="clean" start="7">
+      <figure><a href="akofinder-howto-after.png"><img src="akofinder-howto-after.png" alt="The details of Acme Music after Disable, with the message marked 4 and the Stop button marked 5"></a><figcaption>After Disable.</figcaption></figure>
+      <ol class="clean" start="6">
+        <li>The app leaves the list. To see the app again, set <strong>Startup</strong> to <strong>Turned off</strong>.</li>
         <li>Restart the PC and use the PC as usual for a while.</li>
       </ol>
       <div class="notice"><strong>All good?</strong> Try the next startup. One at a time.<br><strong>Something stopped working?</strong> Go to <a href="#on">Enable startup</a>.</div>
-      <p class="muted">Free memory may change only a little. Many startups are small, and Windows uses memory for other things too.</p>
+      <p class="muted">Memory in use may change only a little. Many startups are small, and Windows uses memory for other things too.</p>
     </section>
 
     <section class="step" id="on">
@@ -106,7 +116,7 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
       <ol class="clean">
         <li>Set <strong>Startup</strong> to <strong>Turned off</strong>.</li>
         <li>Click the app.</li>
-        <li>Press <strong>Enable</strong>.</li>
+        <li>Press <strong>Enable</strong>. The message above <strong>Impact</strong> says when the app starts next.</li>
       </ol>
       <figure><a href="akofinder-howto-enable.png"><img src="akofinder-howto-enable.png" alt="The Turned off list with Acme Music selected and the Enable button marked"></a><figcaption>The Turned off list.</figcaption></figure>
       <h3>One or more changes: use Review changes</h3>
@@ -126,29 +136,16 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
       <figure><a href="akofinder-howto-gray.png"><img src="akofinder-howto-gray.png" alt="Details of a locked Windows item, with the reason marked A and the gray buttons marked B"></a><figcaption>A locked item.</figcaption></figure>
       <ul class="clean">
         <li><strong>A. The reason</strong> is above the buttons, after <strong>Why these are gray</strong>.</li>
-        <li><strong>B. One gray button is normal.</strong> Disable is gray when the startup is already off. Stop is gray when the program is not running.</li>
+        <li><strong>B. One gray button is normal.</strong> Disable is gray when the startup is already off. Stop is gray when nothing is running to stop.</li>
         <li><strong>Locked</strong> means that Windows may not start without the item. AkoFinder could not undo that, so no change is possible.</li>
+        <li><strong>Windows locks the startup setting</strong> means that not even an administrator can change the setting. The reason says what else is possible.</li>
         <li><strong>No safe off switch</strong> means that Windows gives no safe way to disable the item. The reason says what to do instead.</li>
       </ul>
       <div class="notice"><strong>AkoFinder asks to type OFF?</strong> The item is Critical. Not completely sure? Press Cancel. Nothing changes.</div>
     </section>
 
-    <section class="step" id="memory">
-      <h2>5. Free memory</h2>
-      <p><strong>Goal:</strong> stop running apps that do not start with Windows.</p>
-      <p><strong>Save work in progress first.</strong> Unsaved work in a stopped app is lost.</p>
-      <ol class="clean">
-        <li>Press <strong>Free memory</strong> in the main window.</li>
-        <li>Look at the check marks. Apps disabled in AkoFinder are already checked. Uncheck any app in use.</li>
-        <li>Press <strong>Stop app/program</strong>.</li>
-      </ol>
-      <figure><a href="akofinder-howto-free.png"><img src="akofinder-howto-free.png" alt="The Free memory list with two apps checked and the Stop app/program button marked"></a><figcaption>Free memory.</figcaption></figure>
-      <p>The app stays installed. To use the app again, open the app manually.</p>
-      <p class="muted">No list opens? Then none of these apps is running, and nothing needs to stop.</p>
-    </section>
-
     <section class="step" id="uninstall">
-      <h2>6. Uninstall an app</h2>
+      <h2>5. Uninstall an app</h2>
       <p><strong>Goal:</strong> uninstall an app, then remove what stays behind.</p>
       <div class="notice"><strong>An uninstalled app cannot be restored.</strong> The app can only be installed again. Save files and license keys first.</div>
       <ol class="clean">
@@ -168,7 +165,7 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
     </section>
 
     <section class="step" id="clean">
-      <h2>7. Remove or restore leftovers</h2>
+      <h2>6. Remove or restore leftovers</h2>
       <p><strong>Goal:</strong> remove what an uninstalled app left behind, or restore something removed earlier. Press <strong>Deep Cleaning</strong> in the main window.</p>
 
       <h3>Search or Show?</h3>
@@ -209,7 +206,7 @@ figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
     </section>
 
     <section class="step" id="feedback">
-      <h2>8. Send feedback</h2>
+      <h2>7. Send feedback</h2>
       <p><strong>Goal:</strong> show what happened, so AkoLabs can fix the problem or keep what works.</p>
       <ol class="clean">
         <li>Right after something happens, press <strong>Copy status</strong> in the main window. The button says <strong>Copied</strong>.</li>
